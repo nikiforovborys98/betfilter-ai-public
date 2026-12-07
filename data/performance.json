@@ -1,0 +1,18 @@
+[
+  {
+    "model_version": "0.1.0",
+    "total_predictions": 4,
+    "evaluated_predictions": 0,
+    "not_yet_evaluated": 4,
+    "correct_predictions": 0,
+    "incorrect_predictions": 0,
+    "tied_predictions": 0,
+    "accuracy_pct": null,
+    "brier_score": null,
+    "log_loss": null,
+    "mae_home": null,
+    "mae_away": null,
+    "first_prediction_at": "2026-12-07T10:34:53.472294+00:00",
+    "last_prediction_at": "2026-12-07T10:34:53.480898+00:00"
+  }
+]

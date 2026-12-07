@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "match_id": 2026020485,
+    "model_version": "0.1.0",
+    "created_at": "2026-12-07T10:34:53.472294+00:00",
+    "match_start_time": "2026-12-08T02:00:00+00:00",
+    "p_home": 0.28594096706,
+    "p_draw": 0.144571975215,
+    "p_away": 0.569487057724,
+    "expected_home_goals": 3.0,
+    "expected_away_goals": 3.975,
+    "prediction_hash": "406a99df43004965c92e71e289a5ae3109772d2b25c5dbba49a819ad74d97ebf"
+  },
+  {
+    "id": 2,
+    "match_id": 2026020482,
+    "model_version": "0.1.0",
+    "created_at": "2026-12-07T10:34:53.480607+00:00",
+    "match_start_time": "2026-12-07T18:00:00+00:00",
+    "p_home": 0.310013556945,
+    "p_draw": 0.161928851162,
+    "p_away": 0.528057591893,
+    "expected_home_goals": 2.613,
+    "expected_away_goals": 3.3,
+    "prediction_hash": "ca9f847d68ef166443676b13f2801d9915677774590cb3f42c9af16c30cfa493"
+  },
+  {
+    "id": 3,
+    "match_id": 2026020484,
+    "model_version": "0.1.0",
+    "created_at": "2026-12-07T10:34:53.48079+00:00",
+    "match_start_time": "2026-12-08T00:00:00+00:00",
+    "p_home": 0.419553525432,
+    "p_draw": 0.164676152028,
+    "p_away": 0.41577032254,
+    "expected_home_goals": 3.075,
+    "expected_away_goals": 3.063,
+    "prediction_hash": "ac11e316b5636659a923669a59f67a97fe6055fabcaf3aa0ef2087b55dca7bf2"
+  },
+  {
+    "id": 4,
+    "match_id": 2026020483,
+    "model_version": "0.1.0",
+    "created_at": "2026-12-07T10:34:53.480898+00:00",
+    "match_start_time": "2026-12-08T00:00:00+00:00",
+    "p_home": 0.490658519749,
+    "p_draw": 0.170840329836,
+    "p_away": 0.338501150415,
+    "expected_home_goals": 3.0,
+    "expected_away_goals": 2.538,
+    "prediction_hash": "41225bf6b1c84828e0d50b4f2e8f94cb9c56fae66119b9aeebe0de541abd6e4a"
+  }
+]

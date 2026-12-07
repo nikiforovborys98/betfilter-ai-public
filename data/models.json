@@ -1,0 +1,21 @@
+[
+  {
+    "version": "0.1.0",
+    "model_name": "BetFilter AI Baseline",
+    "description": "Independent Poisson model using previous 40 games",
+    "created_at": "2026-12-07T10:28:43.776668+00:00",
+    "sport": "Hockey",
+    "league": "NHL",
+    "market": "Regulation 1X2",
+    "training_window": 40,
+    "backtest_matches": 6292,
+    "brier_score": 0.635434,
+    "log_loss": 1.057213,
+    "accuracy_pct": 46.55,
+    "league_brier": 0.645931,
+    "league_log_loss": 1.065758,
+    "market_brier": null,
+    "market_log_loss": null,
+    "status": "experimental"
+  }
+]
